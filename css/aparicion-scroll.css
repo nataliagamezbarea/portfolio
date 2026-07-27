@@ -1,0 +1,12 @@
+  /* ── APARICIÓN AL HACER SCROLL ── */
+  .aparece {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .aparece.visible {
+    opacity: 1;
+    transform: none;
+  }
+

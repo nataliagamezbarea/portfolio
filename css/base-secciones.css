@@ -1,0 +1,29 @@
+  /* ── BASE DE SECCIONES ── */
+  section { padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 5vw, 4rem); }
+
+  .contenedor-seccion {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .cabecera-seccion {
+    margin-bottom: 3.5rem;
+  }
+
+  .etiqueta-seccion {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 0.75rem;
+  }
+
+  .titulo-seccion {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+

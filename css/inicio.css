@@ -1,0 +1,192 @@
+  /* ── INICIO ── */
+  #inicio {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 5rem clamp(1.25rem, 5vw, 4rem) 2rem;
+    position: relative;
+  }
+
+  .cuadricula-inicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .foto-perfil {
+    width: clamp(110px, 28vw, 240px);
+    height: clamp(110px, 28vw, 240px);
+    border-radius: 50%;
+    padding: 4px;
+    margin-bottom: 2rem;
+    background: linear-gradient(135deg, var(--red), var(--red-soft));
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.04), 0 25px 50px -18px rgba(192, 57, 43, 0.5);
+  }
+
+  .foto-perfil img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+    border: 4px solid var(--bg);
+  }
+
+  .etiqueta-inicio {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .etiqueta-inicio::before {
+    content: '';
+    display: inline-block;
+    width: 2rem;
+    height: 1px;
+    background: var(--red);
+  }
+
+  .titulo-inicio {
+    font-family: var(--font-display);
+    font-size: clamp(2.1rem, 9vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+    overflow-wrap: break-word;
+  }
+
+  .titulo-inicio .linea-roja { color: var(--red); }
+
+  .rol-inicio {
+    font-family: var(--font-display);
+    font-size: clamp(1.05rem, 3.5vw, 1.4rem);
+    font-weight: 300;
+    color: var(--grey-light);
+    margin-bottom: 2rem;
+    min-height: 2rem;
+  }
+
+  #cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.2em;
+    background: var(--red);
+    vertical-align: middle;
+    margin-left: 2px;
+    animation: blink 1s step-end infinite;
+  }
+
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .descripcion-inicio {
+    color: var(--grey);
+    font-size: clamp(0.9rem, 2.2vw, 1rem);
+    line-height: 1.75;
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+  }
+
+  .botones-inicio {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .boton-primario {
+    background: var(--red);
+    color: var(--white);
+    padding: 0.875rem clamp(1.1rem, 5vw, 2rem);
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .boton-primario:hover { background: var(--red-soft); transform: translateY(-1px); }
+
+  .boton-secundario {
+    border: 1px solid var(--border);
+    color: var(--grey-light);
+    padding: 0.875rem clamp(1.1rem, 5vw, 2rem);
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: border-color 0.2s, color 0.2s, transform 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .boton-secundario:hover { border-color: var(--grey); color: var(--white); transform: translateY(-1px); }
+
+  /* Hero right — stats */
+  .columna-datos-inicio {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .tarjeta-dato {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    transition: border-color 0.2s;
+  }
+
+  .tarjeta-dato:hover { border-color: var(--red); }
+
+  .numero-dato {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--red);
+    line-height: 1;
+    min-width: 4.5rem;
+    flex-shrink: 0;
+  }
+
+  .etiqueta-dato {
+    font-size: 0.875rem;
+    color: var(--grey);
+    line-height: 1.4;
+  }
+
+  .etiqueta-dato strong {
+    display: block;
+    color: var(--white);
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+  }
+
+  /* Hero bg decoration */
+  .linea-fondo-inicio {
+    position: absolute;
+    top: 0; right: 0;
+    width: 40vw;
+    height: 100vh;
+    background: linear-gradient(135deg, transparent 60%, rgba(192,57,43,0.04) 100%);
+    pointer-events: none;
+  }
+

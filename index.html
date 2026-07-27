@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natalia Gámez — Desarrolladora Web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/navegacion.css">
+<link rel="stylesheet" href="css/inicio.css">
+<link rel="stylesheet" href="css/base-secciones.css">
+<link rel="stylesheet" href="css/proyectos.css">
+<link rel="stylesheet" href="css/habilidades.css">
+<link rel="stylesheet" href="css/experiencia.css">
+<link rel="stylesheet" href="css/contacto.css">
+<link rel="stylesheet" href="css/pie-pagina.css">
+<link rel="stylesheet" href="css/aparicion-scroll.css">
+<link rel="stylesheet" href="css/adaptable.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- BARRA DE NAVEGACIÓN -->
+<nav>
+  <a href="#" class="logo-nav">Natalia<span>.</span></a>
+  <ul class="enlaces-nav" id="enlacesNav">
+    <li><a href="#habilidades">Skills</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#educacion">Educación</a></li>
+    <li><a href="#cursos">Cursos</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <button class="boton-menu" id="botonMenu" aria-label="Abrir menú" aria-expanded="false">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</nav>
+<div class="fondo-menu" id="fondoMenu"></div>
+
+<!-- INICIO -->
+<section id="inicio">
+  <div class="linea-fondo-inicio"></div>
+  <div class="cuadricula-inicio">
+    <div class="columna-texto-inicio">
+      <div class="foto-perfil">
+        <img src="img/natalia.jpg" alt="Foto de Natalia Gámez">
+      </div>
+      <div class="etiqueta-inicio">Disponible para trabajar</div>
+      <h1 class="titulo-inicio">
+        Natalia<br>
+        <span class="linea-roja">Gámez.</span>
+      </h1>
+      <p class="rol-inicio"><span id="texto-escrito"></span><span id="cursor"></span></p>
+      <p class="descripcion-inicio">
+        Desarrolladora web con experiencia en proyectos reales, prácticas en empresas del sector sanitario y tecnológico, y una nota media de 9,46 con matrícula de honor.
+      </p>
+      <div class="botones-inicio">
+        <a href="#proyectos" class="boton-primario">
+          <i class="fa-solid fa-bars"></i>
+          Ver proyectos
+        </a>
+        <a href="https://github.com/nataliagamezbarea" target="_blank" class="boton-secundario">
+          <i class="fa-brands fa-github"></i>
+          GitHub
+        </a>
+        <a href="docs/CV-Natalia-Gamez-Barea.pdf" target="_blank" class="boton-secundario">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          Descargar CV
+        </a>
+      </div>
+    </div>
+
+    <div class="columna-datos-inicio">
+      <div class="tarjeta-dato">
+        <div class="numero-dato">9.46</div>
+        <div class="etiqueta-dato">
+          <strong>Matrícula de Honor</strong>
+          Nota media — DAM (Desarrollo de Aplicaciones Multiplataforma), 2025-2026
+        </div>
+      </div>
+      <div class="tarjeta-dato">
+        <div class="numero-dato">43%</div>
+        <div class="etiqueta-dato">
+          <strong>Certificado de discapacidad</strong>
+          Discapacidad física reconocida
+        </div>
+      </div>
+      <div class="tarjeta-dato">
+        <div class="numero-dato">3</div>
+        <div class="etiqueta-dato">
+          <strong>Empresas reales</strong>
+          Son Espases · USO · Habitissimo
+        </div>
+      </div>
+      <div class="tarjeta-dato">
+        <div class="numero-dato">8+</div>
+        <div class="etiqueta-dato">
+          <strong>Proyectos</strong>
+          Web, móvil, clones, automatización
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+  <div class="contenedor-seccion">
+    <div class="cabecera-seccion aparece">
+      <div class="etiqueta-seccion">Stack</div>
+      <h2 class="titulo-seccion">Tecnologías</h2>
+    </div>
+
+    <div class="categorias-habilidades">
+      <div class="aparece">
+        <div class="titulo-categoria">Frontend</div>
+        <div class="fila-habilidades">
+          <span class="chip-habilidad">HTML5</span>
+          <span class="chip-habilidad">CSS3</span>
+          <span class="chip-habilidad">JavaScript</span>
+          <span class="chip-habilidad">React</span>
+          <span class="chip-habilidad">Kotlin</span>
+        </div>
+      </div>
+      <div class="aparece">
+        <div class="titulo-categoria">Backend & Datos</div>
+        <div class="fila-habilidades">
+          <span class="chip-habilidad">PHP</span>
+          <span class="chip-habilidad">Node.js</span>
+          <span class="chip-habilidad">Express</span>
+          <span class="chip-habilidad">Python</span>
+          <span class="chip-habilidad">SQL</span>
+          <span class="chip-habilidad">PostgreSQL</span>
+          <span class="chip-habilidad">MySQL</span>
+        </div>
+      </div>
+      <div class="aparece">
+        <div class="titulo-categoria">Herramientas</div>
+        <div class="fila-habilidades">
+          <span class="chip-habilidad">WordPress</span>
+          <span class="chip-habilidad">Docker</span>
+          <span class="chip-habilidad">Git</span>
+          <span class="chip-habilidad">Electron</span>
+          <span class="chip-habilidad">GitHub</span>
+          <span class="chip-habilidad">PageSpeed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+  <div class="contenedor-seccion">
+    <div class="cabecera-seccion aparece">
+      <div class="etiqueta-seccion">Trabajo</div>
+      <h2 class="titulo-seccion">Proyectos</h2>
+    </div>
+
+    <div class="cuadricula-proyectos">
+
+      <!-- Proyecto Feuso-->
+      <div class="tarjeta-proyecto destacado aparece">
+        <img class="project-img" src="img/proyecto-feuso.jpg" alt="Captura de pantalla del Proyecto Feuso">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">WordPress</span>
+            <span class="etiqueta">PHP</span>
+            <span class="etiqueta">Equipo</span>
+          </div>
+          <h3 class="titulo-proyecto">Proyecto Feuso</h3>
+          <p class="descripcion-proyecto">Web sindical para profesionales de la educación en Baleares. Desarrollada en equipo de cuatro personas con WordPress, ofrece noticias, formación, acceso al BOIB y recursos clave de forma accesible y actualizada.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/fempo_uso" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- API WordPress -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-api-wordpress.jpg" alt="Captura de pantalla del proyecto Utilización API de WordPress">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">JavaScript</span>
+            <span class="etiqueta">WordPress API</span>
+            <span class="etiqueta">HTML</span>
+          </div>
+          <h3 class="titulo-proyecto">Utilización API de WordPress</h3>
+          <p class="descripcion-proyecto">Conexión entre JavaScript, HTML y WordPress mediante la API REST. Cualquier cambio en el contenido de WordPress se refleja automáticamente en la página HTML.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/restaurante-tolos-api" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+            <a href="https://nataliagamezbarea.github.io/restaurante-tolos-api/Vilacuisines.html" target="_blank" class="enlace-proyecto demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta crédito Sheets -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-tarjeta-credito.jpg" alt="Captura de pantalla del proyecto Tarjeta de crédito con Sheets">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">JavaScript</span>
+            <span class="etiqueta">Google Sheets</span>
+            <span class="etiqueta">HTML/CSS</span>
+          </div>
+          <h3 class="titulo-proyecto">Tarjeta de crédito con Sheets</h3>
+          <p class="descripcion-proyecto">Aplicación de registro e inicio de sesión con tarjeta de crédito en tiempo real. Los datos se almacenan en Google Sheets y cualquier cambio se refleja automáticamente.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/tarjeta-en-vivo" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+            <a href="https://nataliagamezbarea.github.io/tarjeta-en-vivo/" target="_blank" class="enlace-proyecto demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gestión Usuarios -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-gestion-usuarios.jpg" alt="Captura de pantalla del proyecto Gestión de Usuarios">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">Electron</span>
+            <span class="etiqueta">Node.js</span>
+            <span class="etiqueta">Express</span>
+          </div>
+          <h3 class="titulo-proyecto">Gestión de Usuarios</h3>
+          <p class="descripcion-proyecto">Aplicación de escritorio con Electron y backend en Node.js + Express con todas las operaciones CRUD para el manejo de datos de usuarios.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/CRUD" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Amazon Clone -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-amazon-clone.jpg" alt="Captura de pantalla del proyecto Amazon Clone">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">HTML</span>
+            <span class="etiqueta">CSS</span>
+            <span class="etiqueta">JavaScript</span>
+          </div>
+          <h3 class="titulo-proyecto">Amazon Clone</h3>
+          <p class="descripcion-proyecto">Réplica de la interfaz de Amazon con HTML, CSS y JavaScript puro. Proyecto enfocado en la fidelidad visual del frontend.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/amazon" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+            <a href="https://nataliagamezbarea.github.io/amazon/amazon.html" target="_blank"  class="enlace-proyecto demo" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spotify Clone -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-spotify-clone.jpg" alt="Captura de pantalla del proyecto Spotify Clone">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">HTML</span>
+            <span class="etiqueta">CSS</span>
+          </div>
+          <h3 class="titulo-proyecto">Spotify Clone</h3>
+          <p class="descripcion-proyecto">Interfaz similar a Spotify con HTML y CSS puro, enfocada en la estética visual y la precisión en el diseño.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/spotify" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+            <a href="https://nataliagamezbarea.github.io/spotify/spotify.html" target="_blank" class="enlace-proyecto demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANTIX -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-antix-quest.jpg" alt="Captura de pantalla del proyecto ANTIX Quest">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">HTML</span>
+            <span class="etiqueta">CSS</span>
+            <span class="etiqueta">JavaScript</span>
+          </div>
+          <h3 class="titulo-proyecto">ANTIX Quest</h3>
+          <p class="descripcion-proyecto">Primera página web, una aventura interactiva para aprender comandos de Linux de forma dinámica y divertida.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/antix-aprender_comandos_basicos_linux" target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+            <a href="https://nataliagamezbarea.github.io/antix-aprender_comandos_basicos_linux/1-Antix_Quest.html" target="_blank" class="enlace-proyecto demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Python Visual -->
+      <div class="tarjeta-proyecto aparece">
+        <img class="project-img" src="img/proyecto-python-visual.jpg" alt="Captura de pantalla del proyecto Python Visual">
+        <div class="cuerpo-proyecto">
+          <div class="etiquetas-proyecto">
+            <span class="etiqueta">Python</span>
+            <span class="etiqueta">GUI</span>
+          </div>
+          <h3 class="titulo-proyecto">Python Visual</h3>
+          <p class="descripcion-proyecto">Calculadora de amor, juego de dados, aplicación web interactiva y app empresarial, todo con interfaces gráficas intuitivas en Python.</p>
+          <div class="enlaces-proyecto">
+            <a href="https://github.com/nataliagamezbarea/APP-PYTHON-VISUAL." target="_blank" class="enlace-proyecto code">
+              <i class="fa-brands fa-github"></i>
+              Código
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section id="experiencia">
+  <div class="contenedor-seccion">
+    <div class="cabecera-seccion aparece">
+      <div class="etiqueta-seccion">Trayectoria</div>
+      <h2 class="titulo-seccion">Experiencia</h2>
+    </div>
+
+    <div class="lista-experiencia">
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">Feb 2026 – Jun 2026</div>
+          <div class="empresa-experiencia">Son Espases</div>
+          <div class="tipo-experiencia">500 horas</div>
+          <div class="nombre-ciclo">Desarrollo de Aplicaciones Multiplataforma</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Desarrolladora — Prácticas Grado Superior</div>
+          <p class="descripcion-experiencia">Integré PortaFIB en el Hospital Son Espases y desarrollé una aplicación móvil "Son Espases" en Kotlin. Trabajo con PHP, CSS, JavaScript y SQL.</p>
+          <div class="tecnologias-experiencia">
+            <span class="insignia-tecnologia">PHP</span>
+            <span class="insignia-tecnologia">Kotlin</span>
+            <span class="insignia-tecnologia">JavaScript</span>
+            <span class="insignia-tecnologia">SQL</span>
+            <span class="insignia-tecnologia">CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">May 2025 – Jun 2025</div>
+          <div class="empresa-experiencia">USO</div>
+          <div class="tipo-experiencia">120 horas</div>
+          <div class="nombre-ciclo">Desarrollo de Aplicaciones Web</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Desarrolladora Web — Prácticas Grado Superior</div>
+          <p class="descripcion-experiencia">Prácticas con WordPress y mentoría de un alumno de grado medio en formación.</p>
+          <div class="tecnologias-experiencia">
+            <span class="insignia-tecnologia">WordPress</span>
+            <span class="insignia-tecnologia">PHP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">Mar 2024 – Jun 2024</div>
+          <div class="empresa-experiencia">Habitissimo</div>
+          <div class="tipo-experiencia">400 horas</div>
+          <div class="nombre-ciclo">Sistemas Microinformáticos y Redes</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Desarrolladora — Prácticas Grado Medio</div>
+          <p class="descripcion-experiencia">400 horas de prácticas con React, PostgreSQL y Docker. Registro de métricas de rendimiento con PageSpeed.</p>
+          <div class="tecnologias-experiencia">
+            <span class="insignia-tecnologia">React</span>
+            <span class="insignia-tecnologia">PostgreSQL</span>
+            <span class="insignia-tecnologia">Docker</span>
+            <span class="insignia-tecnologia">PageSpeed</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCACIÓN -->
+<section id="educacion">
+  <div class="contenedor-seccion">
+    <div class="cabecera-seccion aparece">
+      <div class="etiqueta-seccion">Formación</div>
+      <h2 class="titulo-seccion">Educación</h2>
+    </div>
+
+    <div class="lista-experiencia">
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">20/9/2025 – 19/6/2026</div>
+          <div class="empresa-experiencia">San José Obrero</div>
+          <div class="tipo-experiencia">DAM</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Grado Superior en Desarrollo de Aplicaciones Multiplataforma</div>
+          <p class="descripcion-experiencia">Segundo año cursado con matrícula de honor y una nota media de 9,46.</p>
+        </div>
+      </div>
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">23/9/2024 – 24/6/2025</div>
+          <div class="empresa-experiencia">San José Obrero</div>
+          <div class="tipo-experiencia">DAW</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Grado Superior en Desarrollo de Aplicaciones Web</div>
+          <p class="descripcion-experiencia">Primer año cursado en San José Obrero.</p>
+        </div>
+      </div>
+
+      <div class="item-experiencia aparece">
+        <div class="meta-experiencia">
+          <div class="fecha-experiencia">23/9/2022 – 20/6/2024</div>
+          <div class="empresa-experiencia">San José Obrero</div>
+          <div class="tipo-experiencia">SMR</div>
+        </div>
+        <div class="contenido-experiencia">
+          <div class="puesto-experiencia">Grado Medio de Sistemas Microinformáticos y Redes</div>
+          <p class="descripcion-experiencia">Titulación de base en sistemas, redes y mantenimiento informático.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cabecera-seccion aparece" style="margin-top:3.5rem;">
+      <div class="etiqueta-seccion">Idiomas</div>
+    </div>
+    <div class="fila-habilidades">
+      <span class="chip-habilidad">Español — Nativo</span>
+      <span class="chip-habilidad">Catalán — B1</span>
+      <span class="chip-habilidad">Inglés — Básico</span>
+    </div>
+
+    <p class="nota-cursos" style="margin-top:2rem;">
+      Carnet de conducir B
+    </p>
+  </div>
+</section>
+
+<!-- CURSOS Y CERTIFICACIONES -->
+<section id="cursos">
+  <div class="contenedor-seccion">
+    <div class="cabecera-seccion aparece">
+      <div class="etiqueta-seccion">Formación continua</div>
+      <h2 class="titulo-seccion">Cursos y certificaciones</h2>
+    </div>
+
+    <div class="lista-cursos">
+      <div class="item-curso aparece">
+        <span class="nombre-curso"><i class="fa-solid fa-certificate"></i> IA: Introducción</span>
+        <div class="meta-curso">
+          <span class="duracion-curso">1 hora</span>
+          <a href="https://cdn.openwebinars.net/media/academy/certificate/certificado_BiQ8.jpg" target="_blank" class="enlace-certificado" title="Ver certificado"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="item-curso aparece">
+        <span class="nombre-curso"><i class="fa-solid fa-certificate"></i> Domina ChatGPT con OpenAI</span>
+        <div class="meta-curso">
+          <span class="duracion-curso">3 horas</span>
+          <a href="https://openwebinars.net/certificacion/14GiRp0L?type=jpg" target="_blank" class="enlace-certificado" title="Ver certificado"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="item-curso aparece">
+        <span class="nombre-curso"><i class="fa-solid fa-certificate"></i> Curso de Gitflow profesional</span>
+        <div class="meta-curso">
+          <span class="duracion-curso">5 horas</span>
+          <a href="https://cdn.openwebinars.net/media/academy/certificate/certificado_dW7m.jpg" target="_blank" class="enlace-certificado" title="Ver certificado"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="item-curso aparece">
+        <span class="nombre-curso"><i class="fa-solid fa-certificate"></i> Autopsy: Recuperación de datos</span>
+        <div class="meta-curso">
+          <span class="duracion-curso">1 hora</span>
+          <a href="https://cdn.openwebinars.net/media/academy/certificate/certificado_e9os.jpg" target="_blank" class="enlace-certificado" title="Ver certificado"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="item-curso aparece">
+        <span class="nombre-curso"><i class="fa-solid fa-certificate"></i> Uso de enlaces simbólicos, LVM y RAID en Linux</span>
+        <div class="meta-curso">
+          <span class="duracion-curso">1 hora</span>
+          <a href="https://cdn.openwebinars.net/media/academy/certificate/certificado_EjLt.jpg" target="_blank" class="enlace-certificado" title="Ver certificado"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contenedor-seccion">
+    <div class="cuadricula-contacto">
+      <div class="columna-texto-contacto aparece">
+        <div class="etiqueta-seccion">Contacto</div>
+        <h2 class="titulo-seccion">Contacte conmigo</h2>
+        <p class="descripcion-contacto">He finalizado el Grado Superior en Desarrollo de Aplicaciones Multiplataforma y continúo formándome de manera constante. Si dispone de alguna vacante, propuesta o proyecto en el que pueda aportar valor, no dude en ponerse en contacto conmigo.</p>
+        <div class="enlaces-contacto">
+          <a href="mailto:nataliagbarea@gmail.com" class="item-contacto">
+            <div class="icono-contacto">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            nataliagbarea@gmail.com
+          </a>
+          <a href="https://github.com/nataliagamezbarea" target="_blank" class="item-contacto">
+            <div class="icono-contacto">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            github.com/nataliagamezbarea
+          </a>
+          <a href="tel:+34617493463" class="item-contacto">
+            <div class="icono-contacto">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            +34 617 49 34 63
+          </a>
+        </div>
+      </div>
+
+      <div class="columna-tarjeta-contacto aparece">
+        <div class="insignia-disponible">Disponible ahora</div>
+        <h3>¿Tiene un proyecto en mente?</h3>
+        <p>Disponibilidad inmediata para incorporarme, en Palma o en remoto.</p>
+        <a href="mailto:nataliagbarea@gmail.com" class="boton-primario" style="width:100%; justify-content:center;">
+          Enviar correo →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
